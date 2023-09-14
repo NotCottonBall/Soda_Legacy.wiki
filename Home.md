@@ -1,5 +1,8 @@
-Welcome to the Soda wiki!
+Hello Theree! <br>
+Are you ready with your drink to learn the Soda Engine!?!?!
 
-If you see any typos or mistakes then feel free to edit them
+In this wiki/docs, we are gonna learn the engine by
+1. taking a look at the **features/functions of the Engine** and what they can be used for
+2. **Make a game** inside the Engine
 
-<b>DRINK SODA!!!</b>
+### **DRINK SODA!!!**
